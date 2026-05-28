@@ -1,0 +1,242 @@
+[2026-05-28 12:46:07.620] [INFO] [r.edu.session13.Session13Application] - Starting Session13Application using Java 17.0.18 with PID 7924 (C:\Users\Admin\OneDrive\Desktop\rikkei\java\Java Service\Session13\build\classes\java\main started by Admin in C:\Users\Admin\OneDrive\Desktop\rikkei\java\Java Service\Session13)
+[2026-05-28 12:46:07.628] [DEBUG] [r.edu.session13.Session13Application] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-05-28 12:46:07.629] [INFO] [r.edu.session13.Session13Application] - No active profile set, falling back to 1 default profile: "default"
+[2026-05-28 12:46:07.762] [INFO] [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[2026-05-28 12:46:07.764] [INFO] [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[2026-05-28 12:46:10.799] [INFO] [o.s.d.r.c.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-05-28 12:46:10.993] [INFO] [o.s.d.r.c.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 170 ms. Found 1 JPA repository interface.
+[2026-05-28 12:46:14.010] [INFO] [o.s.b.w.e.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-05-28 12:46:14.033] [INFO] [o.a.coyote.http11.Http11NioProtocol] - Initializing ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:46:14.037] [INFO] [o.a.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-05-28 12:46:14.038] [INFO] [o.a.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+[2026-05-28 12:46:14.165] [INFO] [o.a.c.c.C.[Tomcat].[localhost].[/]] - Initializing Spring embedded WebApplicationContext
+[2026-05-28 12:46:14.166] [INFO] [o.s.b.w.s.c.ServletWebServerApplicationContext] - Root WebApplicationContext: initialization completed in 6400 ms
+[2026-05-28 12:46:14.388] [WARN] [o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'dataSourceScriptDatabaseInitializer' defined in class path resource [org/springframework/boot/autoconfigure/sql/init/DataSourceInitializationConfiguration.class]: Unsatisfied dependency expressed through method 'dataSourceScriptDatabaseInitializer' parameter 0: Error creating bean with name 'dataSource' defined in class path resource [org/springframework/boot/autoconfigure/jdbc/DataSourceConfiguration$Hikari.class]: Failed to instantiate [com.zaxxer.hikari.HikariDataSource]: Factory method 'dataSource' threw exception with message: Failed to determine a suitable driver class
+[2026-05-28 12:46:14.393] [INFO] [o.a.catalina.core.StandardService] - Stopping service [Tomcat]
+[2026-05-28 12:46:14.435] [INFO] [o.s.b.a.l.ConditionEvaluationReportLogger] - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+[2026-05-28 12:46:14.477] [ERROR] [o.s.b.d.LoggingFailureAnalysisReporter] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to configure a DataSource: 'url' attribute is not specified and no embedded datasource could be configured.
+
+Reason: Failed to determine a suitable driver class
+
+
+Action:
+
+Consider the following:
+	If you want an embedded database (H2, HSQL or Derby), please put it on the classpath.
+	If you have database settings to be loaded from a particular profile you may need to activate it (no profiles are currently active).
+
+[2026-05-28 12:48:30.000] [INFO] [r.edu.session13.Session13Application] - Starting Session13Application using Java 17.0.18 with PID 1988 (C:\Users\Admin\OneDrive\Desktop\rikkei\java\Java Service\Session13\build\classes\java\main started by Admin in C:\Users\Admin\OneDrive\Desktop\rikkei\java\Java Service\Session13)
+[2026-05-28 12:48:30.002] [DEBUG] [r.edu.session13.Session13Application] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-05-28 12:48:30.004] [INFO] [r.edu.session13.Session13Application] - No active profile set, falling back to 1 default profile: "default"
+[2026-05-28 12:48:30.085] [INFO] [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[2026-05-28 12:48:30.086] [INFO] [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[2026-05-28 12:48:31.547] [INFO] [o.s.d.r.c.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-05-28 12:48:31.646] [INFO] [o.s.d.r.c.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 85 ms. Found 1 JPA repository interface.
+[2026-05-28 12:48:33.319] [INFO] [o.s.b.w.e.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-05-28 12:48:33.342] [INFO] [o.a.coyote.http11.Http11NioProtocol] - Initializing ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:48:33.346] [INFO] [o.a.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-05-28 12:48:33.347] [INFO] [o.a.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+[2026-05-28 12:48:33.496] [INFO] [o.a.c.c.C.[Tomcat].[localhost].[/]] - Initializing Spring embedded WebApplicationContext
+[2026-05-28 12:48:33.496] [INFO] [o.s.b.w.s.c.ServletWebServerApplicationContext] - Root WebApplicationContext: initialization completed in 3409 ms
+[2026-05-28 12:48:33.661] [WARN] [o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'dataSourceScriptDatabaseInitializer' defined in class path resource [org/springframework/boot/autoconfigure/sql/init/DataSourceInitializationConfiguration.class]: Unsatisfied dependency expressed through method 'dataSourceScriptDatabaseInitializer' parameter 0: Error creating bean with name 'dataSource' defined in class path resource [org/springframework/boot/autoconfigure/jdbc/DataSourceConfiguration$Hikari.class]: Failed to instantiate [com.zaxxer.hikari.HikariDataSource]: Factory method 'dataSource' threw exception with message: Failed to determine a suitable driver class
+[2026-05-28 12:48:33.665] [INFO] [o.a.catalina.core.StandardService] - Stopping service [Tomcat]
+[2026-05-28 12:48:33.694] [INFO] [o.s.b.a.l.ConditionEvaluationReportLogger] - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+[2026-05-28 12:48:33.728] [ERROR] [o.s.b.d.LoggingFailureAnalysisReporter] - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to configure a DataSource: 'url' attribute is not specified and no embedded datasource could be configured.
+
+Reason: Failed to determine a suitable driver class
+
+
+Action:
+
+Consider the following:
+	If you want an embedded database (H2, HSQL or Derby), please put it on the classpath.
+	If you have database settings to be loaded from a particular profile you may need to activate it (no profiles are currently active).
+
+[2026-05-28 12:51:22.530] [INFO] [r.edu.session13.Session13Application] - Starting Session13Application using Java 17.0.18 with PID 18732 (C:\Users\Admin\OneDrive\Desktop\rikkei\java\Java Service\Session13\build\classes\java\main started by Admin in C:\Users\Admin\OneDrive\Desktop\rikkei\java\Java Service\Session13)
+[2026-05-28 12:51:22.532] [DEBUG] [r.edu.session13.Session13Application] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-05-28 12:51:22.533] [INFO] [r.edu.session13.Session13Application] - No active profile set, falling back to 1 default profile: "default"
+[2026-05-28 12:51:22.635] [INFO] [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[2026-05-28 12:51:22.636] [INFO] [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[2026-05-28 12:51:25.057] [INFO] [o.s.d.r.c.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-05-28 12:51:25.251] [INFO] [o.s.d.r.c.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 143 ms. Found 1 JPA repository interface.
+[2026-05-28 12:51:27.362] [INFO] [o.s.b.w.e.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-05-28 12:51:27.403] [INFO] [o.a.coyote.http11.Http11NioProtocol] - Initializing ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:51:27.411] [INFO] [o.a.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-05-28 12:51:27.412] [INFO] [o.a.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+[2026-05-28 12:51:27.673] [INFO] [o.a.c.c.C.[Tomcat].[localhost].[/]] - Initializing Spring embedded WebApplicationContext
+[2026-05-28 12:51:27.674] [INFO] [o.s.b.w.s.c.ServletWebServerApplicationContext] - Root WebApplicationContext: initialization completed in 5037 ms
+[2026-05-28 12:51:28.586] [INFO] [o.h.jpa.internal.util.LogHelper] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-05-28 12:51:28.920] [INFO] [org.hibernate.Version] - HHH000412: Hibernate ORM core version 6.4.4.Final
+[2026-05-28 12:51:29.102] [INFO] [o.h.c.i.RegionFactoryInitiator] - HHH000026: Second-level cache disabled
+[2026-05-28 12:51:30.153] [INFO] [o.s.o.j.p.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-05-28 12:51:30.294] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Starting...
+[2026-05-28 12:51:31.756] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@46bc0ed1
+[2026-05-28 12:51:31.766] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Start completed.
+[2026-05-28 12:51:32.068] [WARN] [org.hibernate.orm.deprecation] - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-05-28 12:51:34.776] [INFO] [o.h.e.t.j.p.i.JtaPlatformInitiator] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-05-28 12:51:35.113] [INFO] [o.s.o.j.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 12:51:36.481] [WARN] [o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-05-28 12:51:38.509] [INFO] [o.s.b.d.a.OptionalLiveReloadServer] - LiveReload server is running on port 35729
+[2026-05-28 12:51:38.556] [INFO] [o.a.coyote.http11.Http11NioProtocol] - Starting ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:51:38.603] [INFO] [o.s.b.w.e.tomcat.TomcatWebServer] - Tomcat started on port 8080 (http) with context path ''
+[2026-05-28 12:51:38.625] [INFO] [r.edu.session13.Session13Application] - Started Session13Application in 17.256 seconds (process running for 18.878)
+[2026-05-28 12:53:10.478] [INFO] [o.a.c.c.C.[Tomcat].[localhost].[/]] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[2026-05-28 12:53:10.487] [INFO] [o.s.web.servlet.DispatcherServlet] - Initializing Servlet 'dispatcherServlet'
+[2026-05-28 12:53:10.524] [INFO] [o.s.web.servlet.DispatcherServlet] - Completed initialization in 35 ms
+[2026-05-28 12:53:10.674] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.getAllBooks() - Tham so: []
+[2026-05-28 12:53:10.675] [DEBUG] [r.e.s.service.BookServiceImpl] - Lay danh sach tat ca sach
+[2026-05-28 12:53:11.176] [INFO] [r.e.s.service.BookServiceImpl] - Lay thanh cong 0 sach
+[2026-05-28 12:53:11.177] [INFO] [r.e.s.aspect.BookServiceAspect] - Sau khi thuc thi thanh cong: BookServiceImpl.getAllBooks() - Ket qua: []
+[2026-05-28 12:53:43.442] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.getBookById(..) - Tham so: [1]
+[2026-05-28 12:53:43.443] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 1
+[2026-05-28 12:53:43.510] [ERROR] [r.e.s.service.BookServiceImpl] - Khong tim thay sach voi ID: 1
+[2026-05-28 12:53:43.512] [ERROR] [r.e.s.aspect.BookServiceAspect] - Ngoai le trong: BookServiceImpl.getBookById(..) - Loi: Khong tim thay sach voi ID: 1
+[2026-05-28 12:53:43.575] [WARN] [o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver] - Resolved [ra.edu.session13.exception.BookNotFoundException: Khong tim thay sach voi ID: 1]
+[2026-05-28 12:54:01.590] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.getBookById(..) - Tham so: [999]
+[2026-05-28 12:54:01.591] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 999
+[2026-05-28 12:54:01.600] [ERROR] [r.e.s.service.BookServiceImpl] - Khong tim thay sach voi ID: 999
+[2026-05-28 12:54:01.601] [ERROR] [r.e.s.aspect.BookServiceAspect] - Ngoai le trong: BookServiceImpl.getBookById(..) - Loi: Khong tim thay sach voi ID: 999
+[2026-05-28 12:54:01.604] [WARN] [o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver] - Resolved [ra.edu.session13.exception.BookNotFoundException: Khong tim thay sach voi ID: 999]
+[2026-05-28 12:54:42.655] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.getAllBooks() - Tham so: []
+[2026-05-28 12:54:42.656] [DEBUG] [r.e.s.service.BookServiceImpl] - Lay danh sach tat ca sach
+[2026-05-28 12:54:42.670] [INFO] [r.e.s.service.BookServiceImpl] - Lay thanh cong 0 sach
+[2026-05-28 12:54:42.671] [INFO] [r.e.s.aspect.BookServiceAspect] - Sau khi thuc thi thanh cong: BookServiceImpl.getAllBooks() - Ket qua: []
+[2026-05-28 12:55:34.496] [INFO] [o.s.o.j.LocalContainerEntityManagerFactoryBean] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 12:55:34.558] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown initiated...
+[2026-05-28 12:55:34.629] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown completed.
+[2026-05-28 12:55:44.872] [INFO] [r.edu.session13.Session13Application] - Starting Session13Application using Java 17.0.18 with PID 4824 (C:\Users\Admin\OneDrive\Desktop\rikkei\java\Java Service\Session13\build\classes\java\main started by Admin in C:\Users\Admin\OneDrive\Desktop\rikkei\java\Java Service\Session13)
+[2026-05-28 12:55:44.875] [DEBUG] [r.edu.session13.Session13Application] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-05-28 12:55:44.878] [INFO] [r.edu.session13.Session13Application] - No active profile set, falling back to 1 default profile: "default"
+[2026-05-28 12:55:45.015] [INFO] [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[2026-05-28 12:55:45.015] [INFO] [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[2026-05-28 12:55:49.322] [INFO] [o.s.d.r.c.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-05-28 12:55:49.734] [INFO] [o.s.d.r.c.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 361 ms. Found 1 JPA repository interface.
+[2026-05-28 12:55:55.328] [INFO] [o.s.b.w.e.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-05-28 12:55:55.364] [INFO] [o.a.coyote.http11.Http11NioProtocol] - Initializing ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:55:55.370] [INFO] [o.a.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-05-28 12:55:55.372] [INFO] [o.a.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+[2026-05-28 12:55:55.627] [INFO] [o.a.c.c.C.[Tomcat].[localhost].[/]] - Initializing Spring embedded WebApplicationContext
+[2026-05-28 12:55:55.629] [INFO] [o.s.b.w.s.c.ServletWebServerApplicationContext] - Root WebApplicationContext: initialization completed in 10613 ms
+[2026-05-28 12:55:56.593] [INFO] [o.h.jpa.internal.util.LogHelper] - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-05-28 12:55:56.740] [INFO] [org.hibernate.Version] - HHH000412: Hibernate ORM core version 6.4.4.Final
+[2026-05-28 12:55:56.860] [INFO] [o.h.c.i.RegionFactoryInitiator] - HHH000026: Second-level cache disabled
+[2026-05-28 12:55:58.206] [INFO] [o.s.o.j.p.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-05-28 12:55:58.377] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Starting...
+[2026-05-28 12:55:59.838] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@64d9aab3
+[2026-05-28 12:55:59.844] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Start completed.
+[2026-05-28 12:56:00.082] [WARN] [org.hibernate.orm.deprecation] - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-05-28 12:56:02.321] [INFO] [o.h.e.t.j.p.i.JtaPlatformInitiator] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-05-28 12:56:02.467] [INFO] [o.s.o.j.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 12:56:04.504] [WARN] [o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-05-28 12:56:07.004] [INFO] [o.s.b.d.a.OptionalLiveReloadServer] - LiveReload server is running on port 35729
+[2026-05-28 12:56:07.112] [INFO] [o.a.coyote.http11.Http11NioProtocol] - Starting ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:56:07.216] [INFO] [o.s.b.w.e.tomcat.TomcatWebServer] - Tomcat started on port 8080 (http) with context path ''
+[2026-05-28 12:56:07.254] [INFO] [r.edu.session13.Session13Application] - Started Session13Application in 24.09 seconds (process running for 27.955)
+[2026-05-28 12:56:28.819] [INFO] [o.a.c.c.C.[Tomcat].[localhost].[/]] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[2026-05-28 12:56:28.821] [INFO] [o.s.web.servlet.DispatcherServlet] - Initializing Servlet 'dispatcherServlet'
+[2026-05-28 12:56:28.841] [INFO] [o.s.web.servlet.DispatcherServlet] - Completed initialization in 16 ms
+[2026-05-28 12:56:29.000] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.getAllBooks() - Tham so: []
+[2026-05-28 12:56:29.000] [DEBUG] [r.e.s.service.BookServiceImpl] - Lay danh sach tat ca sach
+[2026-05-28 12:56:30.146] [INFO] [r.e.s.service.BookServiceImpl] - Lay thanh cong 0 sach
+[2026-05-28 12:56:30.146] [INFO] [r.e.s.aspect.BookServiceAspect] - Sau khi thuc thi thanh cong: BookServiceImpl.getAllBooks() - Ket qua: []
+[2026-05-28 12:58:14.413] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.getBookById(..) - Tham so: [1]
+[2026-05-28 12:58:14.414] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 1
+[2026-05-28 12:58:14.465] [ERROR] [r.e.s.service.BookServiceImpl] - Khong tim thay sach voi ID: 1
+[2026-05-28 12:58:14.467] [ERROR] [r.e.s.aspect.BookServiceAspect] - Ngoai le trong: BookServiceImpl.getBookById(..) - Loi: Khong tim thay sach voi ID: 1
+[2026-05-28 12:58:14.510] [WARN] [o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver] - Resolved [ra.edu.session13.exception.BookNotFoundException: Khong tim thay sach voi ID: 1]
+[2026-05-28 12:58:51.258] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.getBookById(..) - Tham so: [999]
+[2026-05-28 12:58:51.259] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 999
+[2026-05-28 12:58:51.268] [ERROR] [r.e.s.service.BookServiceImpl] - Khong tim thay sach voi ID: 999
+[2026-05-28 12:58:51.268] [ERROR] [r.e.s.aspect.BookServiceAspect] - Ngoai le trong: BookServiceImpl.getBookById(..) - Loi: Khong tim thay sach voi ID: 999
+[2026-05-28 12:58:51.271] [WARN] [o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver] - Resolved [ra.edu.session13.exception.BookNotFoundException: Khong tim thay sach voi ID: 999]
+[2026-05-28 12:59:26.790] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.createBook(..) - Tham so: [Book(id=null, title=Clean Code, author=Robert Martin, category=Programming, quantity=15)]
+[2026-05-28 12:59:26.791] [DEBUG] [r.e.s.service.BookServiceImpl] - Tao sach moi: Clean Code
+[2026-05-28 12:59:27.062] [INFO] [r.e.s.service.BookServiceImpl] - Tao thanh cong sach voi ID: 1
+[2026-05-28 12:59:27.062] [INFO] [r.e.s.aspect.BookServiceAspect] - Sau khi thuc thi thanh cong: BookServiceImpl.createBook(..) - Ket qua: Book(id=1, title=Clean Code, author=Robert Martin, category=Programming, quantity=15)
+[2026-05-28 13:00:12.238] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.createBook(..) - Tham so: [Book(id=null, title=null, author=null, category=Programming, quantity=15)]
+[2026-05-28 13:00:12.239] [DEBUG] [r.e.s.service.BookServiceImpl] - Tao sach moi: null
+[2026-05-28 13:00:12.307] [ERROR] [r.e.s.aspect.BookServiceAspect] - Ngoai le trong: BookServiceImpl.createBook(..) - Loi: not-null property references a null or transient value : ra.edu.session13.entity.Book.author
+[2026-05-28 13:00:12.321] [WARN] [o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver] - Resolved [org.springframework.dao.DataIntegrityViolationException: not-null property references a null or transient value : ra.edu.session13.entity.Book.author]
+[2026-05-28 13:00:46.686] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.updateBook(..) - Tham so: [1, Book(id=null, title=Clean Code Updated, author=Robert C. Martin, category=Software Engineering, quantity=20)]
+[2026-05-28 13:00:46.686] [DEBUG] [r.e.s.service.BookServiceImpl] - Cap nhat toan bo sach voi ID: 1
+[2026-05-28 13:00:46.686] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 1
+[2026-05-28 13:00:46.730] [INFO] [r.e.s.service.BookServiceImpl] - Tim thay sach voi ID: 1
+[2026-05-28 13:00:46.809] [INFO] [r.e.s.service.BookServiceImpl] - Cap nhat thanh cong sach voi ID: 1
+[2026-05-28 13:00:46.810] [INFO] [r.e.s.aspect.BookServiceAspect] - Sau khi thuc thi thanh cong: BookServiceImpl.updateBook(..) - Ket qua: Book(id=1, title=Clean Code Updated, author=Robert C. Martin, category=Software Engineering, quantity=20)
+[2026-05-28 13:01:29.913] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.updateBook(..) - Tham so: [999, Book(id=null, title=Test, author=Test, category=Test, quantity=1)]
+[2026-05-28 13:01:29.914] [DEBUG] [r.e.s.service.BookServiceImpl] - Cap nhat toan bo sach voi ID: 999
+[2026-05-28 13:01:29.914] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 999
+[2026-05-28 13:01:29.928] [ERROR] [r.e.s.service.BookServiceImpl] - Khong tim thay sach voi ID: 999
+[2026-05-28 13:01:29.929] [ERROR] [r.e.s.aspect.BookServiceAspect] - Ngoai le trong: BookServiceImpl.updateBook(..) - Loi: Khong tim thay sach voi ID: 999
+[2026-05-28 13:01:29.932] [WARN] [o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver] - Resolved [ra.edu.session13.exception.BookNotFoundException: Khong tim thay sach voi ID: 999]
+[2026-05-28 13:02:04.599] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.patchBook(..) - Tham so: [1, Book(id=null, title=null, author=null, category=null, quantity=25)]
+[2026-05-28 13:02:04.601] [DEBUG] [r.e.s.service.BookServiceImpl] - Cap nhat mot phan sach voi ID: 1
+[2026-05-28 13:02:04.601] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 1
+[2026-05-28 13:02:04.623] [INFO] [r.e.s.service.BookServiceImpl] - Tim thay sach voi ID: 1
+[2026-05-28 13:02:04.663] [INFO] [r.e.s.service.BookServiceImpl] - Cap nhat mot phan thanh cong sach voi ID: 1
+[2026-05-28 13:02:04.664] [INFO] [r.e.s.aspect.BookServiceAspect] - Sau khi thuc thi thanh cong: BookServiceImpl.patchBook(..) - Ket qua: Book(id=1, title=Clean Code Updated, author=Robert C. Martin, category=Software Engineering, quantity=25)
+[2026-05-28 13:02:30.893] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.patchBook(..) - Tham so: [999, Book(id=null, title=null, author=null, category=null, quantity=25)]
+[2026-05-28 13:02:30.894] [DEBUG] [r.e.s.service.BookServiceImpl] - Cap nhat mot phan sach voi ID: 999
+[2026-05-28 13:02:30.894] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 999
+[2026-05-28 13:02:30.902] [ERROR] [r.e.s.service.BookServiceImpl] - Khong tim thay sach voi ID: 999
+[2026-05-28 13:02:30.903] [ERROR] [r.e.s.aspect.BookServiceAspect] - Ngoai le trong: BookServiceImpl.patchBook(..) - Loi: Khong tim thay sach voi ID: 999
+[2026-05-28 13:02:30.909] [WARN] [o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver] - Resolved [ra.edu.session13.exception.BookNotFoundException: Khong tim thay sach voi ID: 999]
+[2026-05-28 13:03:12.714] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.deleteBook(..) - Tham so: [1]
+[2026-05-28 13:03:12.714] [DEBUG] [r.e.s.service.BookServiceImpl] - Xoa sach voi ID: 1
+[2026-05-28 13:03:12.714] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 1
+[2026-05-28 13:03:12.724] [INFO] [r.e.s.service.BookServiceImpl] - Tim thay sach voi ID: 1
+[2026-05-28 13:03:12.832] [INFO] [r.e.s.service.BookServiceImpl] - Xoa thanh cong sach voi ID: 1
+[2026-05-28 13:03:12.833] [INFO] [r.e.s.aspect.BookServiceAspect] - Sau khi thuc thi thanh cong: BookServiceImpl.deleteBook(..) - Ket qua: null
+[2026-05-28 13:03:33.764] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.deleteBook(..) - Tham so: [999]
+[2026-05-28 13:03:33.764] [DEBUG] [r.e.s.service.BookServiceImpl] - Xoa sach voi ID: 999
+[2026-05-28 13:03:33.764] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 999
+[2026-05-28 13:03:33.774] [ERROR] [r.e.s.service.BookServiceImpl] - Khong tim thay sach voi ID: 999
+[2026-05-28 13:03:33.774] [ERROR] [r.e.s.aspect.BookServiceAspect] - Ngoai le trong: BookServiceImpl.deleteBook(..) - Loi: Khong tim thay sach voi ID: 999
+[2026-05-28 13:03:33.777] [WARN] [o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver] - Resolved [ra.edu.session13.exception.BookNotFoundException: Khong tim thay sach voi ID: 999]
+[2026-05-28 13:07:13.956] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.getAllBooks() - Tham so: []
+[2026-05-28 13:07:13.961] [DEBUG] [r.e.s.service.BookServiceImpl] - Lay danh sach tat ca sach
+[2026-05-28 13:07:14.109] [INFO] [r.e.s.service.BookServiceImpl] - Lay thanh cong 0 sach
+[2026-05-28 13:07:14.110] [INFO] [r.e.s.aspect.BookServiceAspect] - Sau khi thuc thi thanh cong: BookServiceImpl.getAllBooks() - Ket qua: []
+[2026-05-28 13:07:35.978] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.getBookById(..) - Tham so: [1]
+[2026-05-28 13:07:35.979] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 1
+[2026-05-28 13:07:35.988] [ERROR] [r.e.s.service.BookServiceImpl] - Khong tim thay sach voi ID: 1
+[2026-05-28 13:07:35.989] [ERROR] [r.e.s.aspect.BookServiceAspect] - Ngoai le trong: BookServiceImpl.getBookById(..) - Loi: Khong tim thay sach voi ID: 1
+[2026-05-28 13:07:35.993] [WARN] [o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver] - Resolved [ra.edu.session13.exception.BookNotFoundException: Khong tim thay sach voi ID: 1]
+[2026-05-28 13:07:51.498] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.getBookById(..) - Tham so: [1]
+[2026-05-28 13:07:51.499] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 1
+[2026-05-28 13:07:51.507] [ERROR] [r.e.s.service.BookServiceImpl] - Khong tim thay sach voi ID: 1
+[2026-05-28 13:07:51.507] [ERROR] [r.e.s.aspect.BookServiceAspect] - Ngoai le trong: BookServiceImpl.getBookById(..) - Loi: Khong tim thay sach voi ID: 1
+[2026-05-28 13:07:51.509] [WARN] [o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver] - Resolved [ra.edu.session13.exception.BookNotFoundException: Khong tim thay sach voi ID: 1]
+[2026-05-28 13:08:08.917] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.getBookById(..) - Tham so: [1]
+[2026-05-28 13:08:08.917] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 1
+[2026-05-28 13:08:08.926] [ERROR] [r.e.s.service.BookServiceImpl] - Khong tim thay sach voi ID: 1
+[2026-05-28 13:08:08.926] [ERROR] [r.e.s.aspect.BookServiceAspect] - Ngoai le trong: BookServiceImpl.getBookById(..) - Loi: Khong tim thay sach voi ID: 1
+[2026-05-28 13:08:08.928] [WARN] [o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver] - Resolved [ra.edu.session13.exception.BookNotFoundException: Khong tim thay sach voi ID: 1]
+[2026-05-28 13:08:33.544] [INFO] [r.e.s.aspect.BookServiceAspect] - Truoc khi thuc thi: BookServiceImpl.getBookById(..) - Tham so: [999]
+[2026-05-28 13:08:33.544] [DEBUG] [r.e.s.service.BookServiceImpl] - Tim sach voi ID: 999
+[2026-05-28 13:08:33.559] [ERROR] [r.e.s.service.BookServiceImpl] - Khong tim thay sach voi ID: 999
+[2026-05-28 13:08:33.560] [ERROR] [r.e.s.aspect.BookServiceAspect] - Ngoai le trong: BookServiceImpl.getBookById(..) - Loi: Khong tim thay sach voi ID: 999
+[2026-05-28 13:08:33.565] [WARN] [o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver] - Resolved [ra.edu.session13.exception.BookNotFoundException: Khong tim thay sach voi ID: 999]
+[2026-05-28 13:09:43.224] [INFO] [o.s.o.j.LocalContainerEntityManagerFactoryBean] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 13:09:43.274] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown initiated...
+[2026-05-28 13:09:43.332] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown completed.
